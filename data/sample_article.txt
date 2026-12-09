@@ -1,0 +1,9 @@
+Artificial intelligence is transforming the way people live and work. In recent years, machine learning models have become capable of understanding language, recognising images, and making predictions from large datasets. Companies across healthcare, finance, and education now use AI to automate routine tasks and improve decision making.
+
+Natural language processing, or NLP, is the branch of AI that helps computers understand human language. It powers tools such as chatbots, translators, and search engines. One important NLP task is text summarization, which condenses a long document into a short version that keeps the key ideas.
+
+There are two main approaches to text summarization. Extractive summarization selects the most important sentences directly from the source text. Abstractive summarization generates new sentences that capture the meaning of the original, much like a human would write.
+
+Extractive methods usually rely on word frequency, sentence position, and similarity scores to rank sentences. They are fast, simple, and do not require large training datasets. Abstractive methods typically use deep learning models such as transformers, which need more computing power but produce more natural summaries.
+
+As the amount of online information keeps growing, summarization tools help readers save time. Students, researchers, and journalists can quickly review long reports and focus on the most relevant details. The future of NLP will likely combine both approaches to deliver accurate and readable summaries.
